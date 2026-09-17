@@ -37,7 +37,7 @@ Because tutorials can be intimidating, and documentation... overwhelming. Projec
 ## 🌱 Getting Started
 
 1. Clone this repo  
-   `git clone https://github.com/GreyWaveStudios/project-den`
+   `git clone https://github.com/greyvortex/project-den`
 
 2. Browse the `/projects` directory  
    Each folder includes:
