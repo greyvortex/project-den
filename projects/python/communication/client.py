@@ -42,15 +42,14 @@ class Chat:
         print("Disconnected from server")
 
     def display_message(self,recvmsg):
-        print(recvmsg)
+        print("msg:",recvmsg)
 
     def send_message(self):
         if not self.connected:
             return
         else:
-            print("Enter your message: ", end="")
             try:
-                you = input("")
+                you = input("Enter msg: ")
                 message = f"{self.nickname}: {you}"
                 self.client.send(message.encode('utf-8'))
             except:
